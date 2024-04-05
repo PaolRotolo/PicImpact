@@ -2,6 +2,8 @@
 
 import { Drawer } from 'vaul'
 import { useRouter } from 'next/navigation'
+import { Listbox, ListboxItem } from '@nextui-org/react'
+import React from "react";
 
 export default function VaulDrawer() {
   const router = useRouter()
@@ -14,7 +16,17 @@ export default function VaulDrawer() {
         <Drawer.Content className="bg-zinc-100 dark:bg-slate-900 flex flex-col rounded-t-[10px] h-[88%] mt-24 fixed bottom-0 left-0 right-0">
           <div className="p-4 bg-white dark:bg-slate-900 rounded-t-[10px] flex-1">
             <div className="mx-auto w-12 h-1.5 flex-shrink-0 rounded-full bg-zinc-300 mb-8" />
-            内容
+            <div className="flex flex-col gap-4">
+              <div className="w-full px-1 py-2 rounded-small">
+                <Listbox
+                  aria-label="Actions"
+                >
+                  <ListboxItem key="new">菜单1</ListboxItem>
+                  <ListboxItem key="copy">菜单2</ListboxItem>
+                  <ListboxItem key="edit">菜单3</ListboxItem>
+                </Listbox>
+              </div>
+            </div>
           </div>
           <div className="p-4 bg-zinc-100 dark:bg-slate-800 border-t border-zinc-200 mt-auto">
             <div className="flex gap-6 justify-end max-w-md mx-auto">
