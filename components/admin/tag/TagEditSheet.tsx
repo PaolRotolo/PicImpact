@@ -47,6 +47,7 @@ export default function TagEditSheet(props : Readonly<HandleProps>) {
       onOpenChange={(open) => {
         if (!open) {
           setTagEdit(false)
+          setTagEditData({} as TagType)
         }
       }}
     >
