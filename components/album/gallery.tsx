@@ -1,9 +1,9 @@
 'use client'
 
 import type { HandleProps, ImageHandleProps } from '~/types/props'
-import { useSwrPageTotalHook } from '~/hooks/use-swr-page-total-hook.ts'
+import { useSwrPageTotalHook } from '~/hooks/use-swr-page-total-hook'
 import useSWRInfinite from 'swr/infinite'
-import { useSwrHydrated } from '~/hooks/use-swr-hydrated.ts'
+import { useSwrHydrated } from '~/hooks/use-swr-hydrated'
 import { useTranslations } from 'next-intl'
 import type { ImageType } from '~/types'
 import { ReloadIcon } from '@radix-ui/react-icons'
