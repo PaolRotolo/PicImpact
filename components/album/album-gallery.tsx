@@ -13,7 +13,6 @@ import { MasonryPhotoAlbum, RenderImageContext, RenderImageProps } from 'react-p
 import BlurImage from '~/components/album/blur-image'
 import MasonryItem from '~/components/album/masonry-item'
 
-
 function renderNextImage(
   _: RenderImageProps,
   { photo }: RenderImageContext,
